@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# File kerja agent, tidak ikut submission
+prompts/
+PLAN.md
+REVIEW.md
